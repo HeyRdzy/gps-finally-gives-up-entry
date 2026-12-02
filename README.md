@@ -9,12 +9,11 @@ a navigation device says out loud at the moment it finally gives up on you.
 
 ## Entry
 
-> You ignored 11 turns. I ignored the 12th. It was the only one that mattered.
+> You ignored 11 turns. I ignored the 12th. It was the only exit.
 
-(76 karakter, satu baris. The device stops serving and turns on its owner: it mirrors
+(63 karakter, 63 byte, satu baris. The device stops serving and turns on its owner: it mirrors
 the driver's own behaviour — eleven ignored turns — then confesses the payback, and
-the second reversal lands the real punch: the one turn it withheld was the only one
-that mattered. No recalculating, no signal loss, no fastest route.)
+the second reversal lands the real punch: the one turn it withheld was the only exit. No recalculating, no signal loss, no fastest route.)
 
 ## Cara jalan
 
